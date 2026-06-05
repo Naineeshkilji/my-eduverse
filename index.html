@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduVerse | Learn Beyond Limits</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- [01] STICKY NAVIGATION BAR -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="fa-solid fa-graduation-cap"></i> EduVerse
+            </div>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Pages</a></li>
+                <li><a href="#">Courses</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+            <a href="#" class="btn btn-primary">Register</a>
+        </div>
+    </nav>
+
+    <!-- [02] HERO SECTION -->
+    <section class="hero fade-in">
+        <div class="container hero-grid">
+            <div class="hero-left">
+                <div class="eyebrow-chip">🌐 #1 Online Learning Platform</div>
+                <h1 class="h1-headline">Getting Best Quality Education Is Now More Easier</h1>
+                <p class="section-subtitle">Join EduVerse to build your skills, advance your career, and connect with millions of learners worldwide. Learn beyond limits.</p>
+                <div class="hero-cta">
+                    <button class="btn btn-primary">Get Start</button>
+                    <button class="btn btn-outline">Discover</button>
+                </div>
+                <div class="hero-stats-inline">
+                    <div class="hero-stat-item">
+                        <h4>2M+</h4>
+                        <p>Students</p>
+                    </div>
+                    <div class="hero-stat-item">
+                        <h4>4.9/5</h4>
+                        <p>Ratings</p>
+                    </div>
+                    <div class="hero-stat-item">
+                        <h4>Top 10</h4>
+                        <p>Platform</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="hero-image-wrapper">
+                    <img src="images/hero_woman_1780651173506.png" alt="Happy student learning online">
+                </div>
+                
+                <div class="floating-badge badge-1">
+                    <div style="background:#FFF9ED; color:var(--color-accent); padding:10px; border-radius:50%;"><i class="fa-solid fa-star"></i></div>
+                    <div>
+                        <div style="font-weight:700; font-family:var(--font-heading);">4.9 (10k)</div>
+                        <div style="font-size:12px; color:var(--color-text-body);">Total Reviews</div>
+                    </div>
+                </div>
+                <div class="floating-badge badge-2">
+                    <div style="background:#F0FDF4; color:#22C55E; padding:10px; border-radius:50%;"><i class="fa-solid fa-video"></i></div>
+                    <div>
+                        <div style="font-weight:700; font-family:var(--font-heading);">250+</div>
+                        <div style="font-size:12px; color:var(--color-text-body);">New Courses</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- [03] STATS BAR -->
+    <section class="stats-bar fade-in">
+        <div class="container stats-grid">
+            <div>
+                <div class="stat-number" data-target="2500" data-suffix="+">0</div>
+                <div class="stat-label">Online Courses</div>
+            </div>
+            <div>
+                <div class="stat-number" data-target="18000" data-suffix="+">0</div>
+                <div class="stat-label">Certified Instructors</div>
+            </div>
+            <div>
+                <div class="stat-number" data-target="2000000" data-suffix="M">0</div>
+                <div class="stat-label">Students</div>
+            </div>
+            <div>
+                <div class="stat-number" data-target="100" data-suffix="%">0</div>
+                <div class="stat-label">Success Rate</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- [04] COURSE CATEGORIES SECTION -->
+    <section class="section-padding fade-in">
+        <div class="container">
+            <div class="text-center" style="max-width: 600px; margin-bottom: 48px;">
+                <h2 class="h2-section-title">Explore Top Categories</h2>
+                <p>Discover courses in various fields to jumpstart your career and acquire new skills.</p>
+            </div>
+            
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="cat-icon" style="color: #EC4899; background: #FCE7F3;"><i class="fa-solid fa-pen-nib"></i></div>
+                    <h3>Design & Dev</h3>
+                    <p>Learn UI/UX design, web development, and more.</p>
+                    <a href="#" class="explore-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="category-card">
+                    <div class="cat-icon" style="color: #8B5CF6; background: #EDE9FE;"><i class="fa-solid fa-brain"></i></div>
+                    <h3>Self Development</h3>
+                    <p>Improve productivity, leadership, and personal growth.</p>
+                    <a href="#" class="explore-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="category-card">
+                    <div class="cat-icon" style="color: #F59E0B; background: #FEF3C7;"><i class="fa-solid fa-briefcase"></i></div>
+                    <h3>Business & Consulting</h3>
+                    <p>Master business strategies and financial planning.</p>
+                    <a href="#" class="explore-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="category-card">
+                    <div class="cat-icon" style="color: #10B981; background: #D1FAE5;"><i class="fa-solid fa-bullhorn"></i></div>
+                    <h3>Digital Marketing</h3>
+                    <p>SEO, social media, and online advertising skills.</p>
+                    <a href="#" class="explore-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="category-card">
+                    <div class="cat-icon" style="color: #3B82F6; background: #DBEAFE;"><i class="fa-solid fa-comments"></i></div>
+                    <h3>Marketing & Communication</h3>
+                    <p>Enhance public speaking and corporate communication.</p>
+                    <a href="#" class="explore-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="category-card">
+                    <div class="cat-icon" style="color: #14B8A6; background: #CCFBF1;"><i class="fa-solid fa-chart-line"></i></div>
+                    <h3>Finance Management</h3>
+                    <p>Learn investment, accounting, and money management.</p>
+                    <a href="#" class="explore-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- [05] NEW RELEASE COURSES CAROUSEL -->
+    <section class="section-padding fade-in" style="background: #FAFAFA;">
+        <div class="container">
+            <div class="carousel-header">
+                <div>
+                    <h2 class="h2-section-title">New Release Courses</h2>
+                    <p>Stay updated with our latest expert-led courses.</p>
+                </div>
+                <div class="carousel-nav">
+                    <button class="nav-btn"><i class="fa-solid fa-arrow-left"></i></button>
+                    <button class="nav-btn"><i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+            
+            <div class="carousel-container">
+                <div class="carousel-track">
+                    <!-- Course 1 -->
+                    <div class="course-card">
+                        <img src="images/course_design_1780651186989.png" alt="Course" class="course-thumb">
+                        <div class="course-content">
+                            <span class="badge">Design</span>
+                            <h3 class="course-title">Master UI/UX Design with Figma</h3>
+                            <div class="course-meta">
+                                <div class="instructor">
+                                    <img src="images/mentor_male_1780651222429.png" alt="Mentor">
+                                    <span>Adam Smith</span>
+                                </div>
+                                <div class="rating"><i class="fa-solid fa-star"></i> 4.8</div>
+                            </div>
+                            <div class="course-footer">
+                                <span class="price">$49.00</span>
+                                <button class="btn btn-outline" style="padding: 8px 16px; font-size: 14px;">Enroll</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Course 2 -->
+                    <div class="course-card">
+                        <img src="images/course_business_1780651200802.png" alt="Course" class="course-thumb">
+                        <div class="course-content">
+                            <span class="badge">Business</span>
+                            <h3 class="course-title">Business Strategy Consulting</h3>
+                            <div class="course-meta">
+                                <div class="instructor">
+                                    <img src="images/mentor_female_1780651237771.png" alt="Mentor">
+                                    <span>Sarah Lee</span>
+                                </div>
+                                <div class="rating"><i class="fa-solid fa-star"></i> 4.9</div>
+                            </div>
+                            <div class="course-footer">
+                                <span class="price">$89.00</span>
+                                <button class="btn btn-outline" style="padding: 8px 16px; font-size: 14px;">Enroll</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Course 3 -->
+                    <div class="course-card">
+                        <img src="images/blog_image_1780651266771.png" alt="Course" class="course-thumb">
+                        <div class="course-content">
+                            <span class="badge">Development</span>
+                            <h3 class="course-title">Fullstack Web Development Boot</h3>
+                            <div class="course-meta">
+                                <div class="instructor">
+                                    <img src="images/mentor_male_1780651222429.png" alt="Mentor">
+                                    <span>John Doe</span>
+                                </div>
+                                <div class="rating"><i class="fa-solid fa-star"></i> 5.0</div>
+                            </div>
+                            <div class="course-footer">
+                                <span class="price">$120.00</span>
+                                <button class="btn btn-outline" style="padding: 8px 16px; font-size: 14px;">Enroll</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Course 4 -->
+                    <div class="course-card">
+                        <img src="images/course_design_1780651186989.png" alt="Course" class="course-thumb">
+                        <div class="course-content">
+                            <span class="badge">Marketing</span>
+                            <h3 class="course-title">Digital Marketing Masterclass</h3>
+                            <div class="course-meta">
+                                <div class="instructor">
+                                    <img src="images/mentor_female_1780651237771.png" alt="Mentor">
+                                    <span>Anna Ray</span>
+                                </div>
+                                <div class="rating"><i class="fa-solid fa-star"></i> 4.7</div>
+                            </div>
+                            <div class="course-footer">
+                                <span class="price">$55.00</span>
+                                <button class="btn btn-outline" style="padding: 8px 16px; font-size: 14px;">Enroll</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- [06] MEET OUR MENTORS STRIP -->
+    <section class="section-padding fade-in">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: 48px;">
+                <h2 class="h2-section-title">Meet Our Mentors</h2>
+                <p>Learn directly from industry experts and professionals.</p>
+            </div>
+            
+            <div class="mentors-grid">
+                <!-- Mentor 1 -->
+                <div class="mentor-card">
+                    <img src="images/mentor_male_1780651222429.png" alt="Mentor" class="mentor-photo">
+                    <h3 class="mentor-name">Adam Smith</h3>
+                    <p class="mentor-specialty">UI/UX Designer</p>
+                    <div style="color:var(--color-accent); font-size:12px;"><i class="fa-solid fa-star"></i> 4.9 Rating</div>
+                    <div class="mentor-social">
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+                <!-- Mentor 2 -->
+                <div class="mentor-card">
+                    <img src="images/mentor_female_1780651237771.png" alt="Mentor" class="mentor-photo">
+                    <h3 class="mentor-name">Sarah Lee</h3>
+                    <p class="mentor-specialty">Business Coach</p>
+                    <div style="color:var(--color-accent); font-size:12px;"><i class="fa-solid fa-star"></i> 4.8 Rating</div>
+                    <div class="mentor-social">
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+                <!-- Mentor 3 -->
+                <div class="mentor-card">
+                    <img src="images/student_male_1780651253406.png" alt="Mentor" class="mentor-photo">
+                    <h3 class="mentor-name">John Doe</h3>
+                    <p class="mentor-specialty">Software Engineer</p>
+                    <div style="color:var(--color-accent); font-size:12px;"><i class="fa-solid fa-star"></i> 5.0 Rating</div>
+                    <div class="mentor-social">
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+                <!-- Mentor 4 -->
+                <div class="mentor-card">
+                    <img src="images/hero_woman_1780651173506.png" alt="Mentor" class="mentor-photo">
+                    <h3 class="mentor-name">Anna Ray</h3>
+                    <p class="mentor-specialty">Digital Marketer</p>
+                    <div style="color:var(--color-accent); font-size:12px;"><i class="fa-solid fa-star"></i> 4.7 Rating</div>
+                    <div class="mentor-social">
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+                <!-- Mentor 5 -->
+                <div class="mentor-card">
+                    <img src="images/mentor_male_1780651222429.png" alt="Mentor" class="mentor-photo">
+                    <h3 class="mentor-name">Michael Scott</h3>
+                    <p class="mentor-specialty">Management</p>
+                    <div style="color:var(--color-accent); font-size:12px;"><i class="fa-solid fa-star"></i> 4.9 Rating</div>
+                    <div class="mentor-social">
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <button class="btn btn-outline">View All Mentors</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- [07] POPULAR COURSES GRID -->
+    <section class="section-padding fade-in" style="background: #FAFAFA;">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: 32px;">
+                <h2 class="h2-section-title">Popular Courses</h2>
+            </div>
+            
+            <div class="filter-chips">
+                <div class="chip active">All</div>
+                <div class="chip">Design</div>
+                <div class="chip">Business</div>
+                <div class="chip">Development</div>
+                <div class="chip">Marketing</div>
+            </div>
+            
+            <div class="popular-grid">
+                <!-- Duplicate cards for grid -->
+                <div class="course-card">
+                    <img src="images/course_design_1780651186989.png" alt="Course" class="course-thumb">
+                    <div class="course-content">
+                        <span class="badge">Design</span>
+                        <h3 class="course-title">Master UI/UX Design</h3>
+                        <div class="course-footer" style="border-top:1px solid #eee; padding-top:16px;">
+                            <span class="price">$49.00</span>
+                            <span style="color:var(--color-accent); font-weight:600;"><i class="fa-solid fa-star"></i> 4.8</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <img src="images/course_business_1780651200802.png" alt="Course" class="course-thumb">
+                    <div class="course-content">
+                        <span class="badge">Business</span>
+                        <h3 class="course-title">Business Consulting</h3>
+                        <div class="course-footer" style="border-top:1px solid #eee; padding-top:16px;">
+                            <span class="price">$89.00</span>
+                            <span style="color:var(--color-accent); font-weight:600;"><i class="fa-solid fa-star"></i> 4.9</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <img src="images/blog_image_1780651266771.png" alt="Course" class="course-thumb">
+                    <div class="course-content">
+                        <span class="badge">Development</span>
+                        <h3 class="course-title">Web Dev Boot</h3>
+                        <div class="course-footer" style="border-top:1px solid #eee; padding-top:16px;">
+                            <span class="price">$120.00</span>
+                            <span style="color:var(--color-accent); font-weight:600;"><i class="fa-solid fa-star"></i> 5.0</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <img src="images/course_design_1780651186989.png" alt="Course" class="course-thumb">
+                    <div class="course-content">
+                        <span class="badge">Marketing</span>
+                        <h3 class="course-title">Digital Marketing</h3>
+                        <div class="course-footer" style="border-top:1px solid #eee; padding-top:16px;">
+                            <span class="price">$55.00</span>
+                            <span style="color:var(--color-accent); font-weight:600;"><i class="fa-solid fa-star"></i> 4.7</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <img src="images/course_business_1780651200802.png" alt="Course" class="course-thumb">
+                    <div class="course-content">
+                        <span class="badge">Design</span>
+                        <h3 class="course-title">Advanced Figma</h3>
+                        <div class="course-footer" style="border-top:1px solid #eee; padding-top:16px;">
+                            <span class="price">$45.00</span>
+                            <span style="color:var(--color-accent); font-weight:600;"><i class="fa-solid fa-star"></i> 4.8</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <img src="images/blog_image_1780651266771.png" alt="Course" class="course-thumb">
+                    <div class="course-content">
+                        <span class="badge">Business</span>
+                        <h3 class="course-title">Leadership Basics</h3>
+                        <div class="course-footer" style="border-top:1px solid #eee; padding-top:16px;">
+                            <span class="price">$65.00</span>
+                            <span style="color:var(--color-accent); font-weight:600;"><i class="fa-solid fa-star"></i> 4.9</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <img src="images/course_design_1780651186989.png" alt="Course" class="course-thumb">
+                    <div class="course-content">
+                        <span class="badge">Development</span>
+                        <h3 class="course-title">React Native Pro</h3>
+                        <div class="course-footer" style="border-top:1px solid #eee; padding-top:16px;">
+                            <span class="price">$99.00</span>
+                            <span style="color:var(--color-accent); font-weight:600;"><i class="fa-solid fa-star"></i> 4.6</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <img src="images/course_business_1780651200802.png" alt="Course" class="course-thumb">
+                    <div class="course-content">
+                        <span class="badge">Marketing</span>
+                        <h3 class="course-title">SEO Masterclass</h3>
+                        <div class="course-footer" style="border-top:1px solid #eee; padding-top:16px;">
+                            <span class="price">$79.00</span>
+                            <span style="color:var(--color-accent); font-weight:600;"><i class="fa-solid fa-star"></i> 4.8</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="pagination">
+                <div class="dot active"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- [08] BLOG & ARTICLES -->
+    <section class="section-padding fade-in">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: 48px;">
+                <h2 class="h2-section-title">Latest Articles & News</h2>
+                <p>Read the latest news and insights from our education experts.</p>
+            </div>
+            
+            <div class="blog-grid">
+                <!-- Article 1 -->
+                <div class="article-card">
+                    <div class="article-img-wrap">
+                        <img src="images/blog_image_1780651266771.png" alt="Blog">
+                        <div class="date-badge">
+                            12 <span>Oct</span>
+                        </div>
+                    </div>
+                    <div class="article-content">
+                        <span class="badge" style="background:#E0E7FF; color:var(--color-primary);">Education</span>
+                        <h3 class="article-title">How To Design A Beautiful Interface</h3>
+                        <p>Learn the core principles of UI/UX design and how to apply them to modern web applications.</p>
+                        <a href="#" class="read-more">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Article 2 -->
+                <div class="article-card">
+                    <div class="article-img-wrap">
+                        <img src="images/hero_woman_1780651173506.png" alt="Blog">
+                        <div class="date-badge">
+                            10 <span>Oct</span>
+                        </div>
+                    </div>
+                    <div class="article-content">
+                        <span class="badge" style="background:#E0E7FF; color:var(--color-primary);">Tips & Tricks</span>
+                        <h3 class="article-title">10 Tips To Stay Focused While Learning</h3>
+                        <p>Discover proven strategies to maintain concentration during online learning sessions.</p>
+                        <a href="#" class="read-more">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="pagination" style="margin-top: 48px;">
+                <div class="dot active"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- [09] STUDENT TESTIMONIALS -->
+    <section class="section-padding testimonials-section fade-in">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: 48px;">
+                <h2 class="h2-section-title">What Our Students Say</h2>
+            </div>
+            
+            <div class="testimonials-container">
+                <button class="testi-nav-btn testi-prev"><i class="fa-solid fa-arrow-left"></i></button>
+                <button class="testi-nav-btn testi-next"><i class="fa-solid fa-arrow-right"></i></button>
+                
+                <div style="overflow: hidden;">
+                    <div class="testimonials-track" style="transition: 0.4s ease-out;">
+                        <div class="testimonial-card">
+                            <i class="fa-solid fa-quote-right quote-icon"></i>
+                            <div class="student-info">
+                                <img src="images/student_male_1780651253406.png" alt="Student">
+                                <div>
+                                    <h4 style="font-size: 18px; margin-bottom: 4px;">David Warner</h4>
+                                    <span class="enrolled-course">Enrolled: Web Development Boot</span>
+                                </div>
+                            </div>
+                            <div style="color:var(--color-accent); margin-bottom:16px;">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="review-text">"EduVerse has completely changed the way I learn. The courses are top-notch and the instructors are very knowledgeable. Highly recommend!"</p>
+                        </div>
+                        
+                        <div class="testimonial-card">
+                            <i class="fa-solid fa-quote-right quote-icon"></i>
+                            <div class="student-info">
+                                <img src="images/hero_woman_1780651173506.png" alt="Student">
+                                <div>
+                                    <h4 style="font-size: 18px; margin-bottom: 4px;">Emma Johnson</h4>
+                                    <span class="enrolled-course">Enrolled: UI/UX Design</span>
+                                </div>
+                            </div>
+                            <div style="color:var(--color-accent); margin-bottom:16px;">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="review-text">"The UI/UX course was incredibly detailed and practical. I was able to build a solid portfolio and get my first job as a designer!"</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="pagination" style="margin-top: 32px;">
+                <div class="dot active"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- [10] NEWSLETTER + FOOTER -->
+    <div class="container fade-in">
+        <div class="newsletter-banner">
+            <h2>Subscribe to Our Newsletter</h2>
+            <p>Get the latest news, updates, and offers delivered directly to your inbox.</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit" class="btn btn-accent">Subscribe</button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo"><i class="fa-solid fa-graduation-cap"></i> EduVerse</div>
+                    <p class="footer-text">Empowering students worldwide with top-quality online education and skill-building resources.</p>
+                    <div class="footer-socials">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our Courses</a></li>
+                        <li><a href="#">Mentors</a></li>
+                        <li><a href="#">Pricing</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Categories</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Design & Dev</a></li>
+                        <li><a href="#">Business</a></li>
+                        <li><a href="#">Marketing</a></li>
+                        <li><a href="#">Finance</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact Us</h4>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fa-solid fa-location-dot"></i> 123 Education St, NY</a></li>
+                        <li><a href="#"><i class="fa-solid fa-phone"></i> +1 (555) 123-4567</a></li>
+                        <li><a href="#"><i class="fa-solid fa-envelope"></i> hello@eduverse.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright-bar">
+                <div>&copy; 2026 EduVerse. All rights reserved.</div>
+                <div style="display: flex; gap: 24px;">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
